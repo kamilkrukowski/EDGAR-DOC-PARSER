@@ -1,5 +1,9 @@
 # EDGAR-DOC-PARSER
 
+> **This project is archived and no longer maintained.**
+> Version 0.2.3 is the final release. There will be no further features, bug
+> fixes, or security updates. Existing releases remain installable from PyPI.
+
 ## Documentation
 
 For more information read our documentation hosted [here.](https://kamilkrukowski.github.io/EDGAR-DOC-PARSER)
@@ -28,4 +32,4 @@ for text_8k in dataloader[:3]:
 * 10-Q
 * 8-K
 
-We plan on expanding the list in future releases
+No further filing types will be added.
